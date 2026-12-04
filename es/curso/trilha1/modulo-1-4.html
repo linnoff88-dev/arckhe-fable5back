@@ -10,7 +10,7 @@
   (function(){try{var html=document.documentElement;var DEF={theme:'ARCKHÉ-dark',font:'inter',fontScale:100,lineWidth:68,leading:1.7,accent:'emerald'};function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}var p=clone(DEF);try{var raw=localStorage.getItem('ARCKHÉ.prefs');if(raw){var parsed=JSON.parse(raw);if(parsed&&typeof parsed==='object'){for(var k in DEF)if(parsed[k]!=null)p[k]=parsed[k];}}else{var legacy=localStorage.getItem('theme');if(legacy==='light')p.theme='claro';else if(legacy==='dark')p.theme='ARCKHÉ-dark';}}catch(e){p=clone(DEF);}var THEMES={'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'}};var t=THEMES[p.theme]||THEMES['ARCKHÉ-dark'];if(t.dark===true)html.classList.add('dark');else if(t.dark===false)html.classList.remove('dark');if(t.attr)html.setAttribute('data-theme',t.attr);else html.removeAttribute('data-theme');html.style.colorScheme=(t.cs?t.cs:(html.classList.contains('dark')?'dark':'light'));html.setAttribute('data-font',p.font||'inter');html.setAttribute('data-accent',p.accent||'emerald');var s=html.style,scale=(+p.fontScale||100);s.setProperty('--ARCKHÉ-font-scale',(scale/100).toString());s.setProperty('font-size',scale+'%');s.setProperty('--measure',(+p.lineWidth||68)+'ch');s.setProperty('--lh-body',(+p.leading||1.7).toString());}catch(err){try{document.documentElement.classList.add('dark');document.documentElement.style.colorScheme='dark';}catch(e){}}})()
   </script>
 <script src="https://cdn.tailwindcss.com"></script>
-<script>tailwind.config={darkMode:'class',theme:{extend:{colors:{primary:'#FACC15',dark:{900:'#111827',800:'#1f2937',700:'#374151',600:'#4b5563'}}}}}</script>
+<script>tailwind.config={darkMode:'class',theme:{extend:{colors:{primary:'#6C67BD',dark:{900:'#111827',800:'#1f2937',700:'#374151',600:'#4b5563'}}}}}</script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
 <script data-ARCKHÉ-manifest="" type="application/json">
@@ -79,12 +79,12 @@
     html:not(.dark) [class*="bg-gradient-to"]{background-image:none!important}
 
     /* Light mode - cores especiais */
-    html:not(.dark) .text-primary{color:#a16207}
+    html:not(.dark) .text-primary{color:#6C67BD}
     html:not(.dark) .bg-primary\/10{background-color:rgba(161,98,7,0.08)}
     html:not(.dark) .border-primary\/30{border-color:rgba(161,98,7,0.25)}
-    html:not(.dark) .text-sky-400{color:#0369a1}
-    html:not(.dark) .text-yellow-400{color:#a16207}
-    html:not(.dark) .hover\:text-sky-300:hover{color:#0284c7}
+    html:not(.dark) .text-sky-400{color:#697B93}
+    html:not(.dark) .text-yellow-400{color:#6C67BD}
+    html:not(.dark) .hover\:text-sky-300:hover{color:#697B93}
     html:not(.dark) .text-red-400{color:#b91c1c}
     html:not(.dark) .text-rose-400{color:#9f1239}
     html:not(.dark) .text-blue-400{color:#2563eb}
@@ -103,9 +103,9 @@
     /* Diagramas: contido no light mode */
     html:not(.dark) svg[role="img"]{filter:saturate(0.82) brightness(0.96)}
   </style>
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-fable5back/es/curso/trilha1/"/><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-fable5back/en/es/curso/trilha1/"/><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-fable5back/es/es/curso/trilha1/"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-fable5back/es/curso/trilha1/"/><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-fable5back/en/"/><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-fable5back/es/"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-dark-800 focus:text-emerald-400 focus:rounded-lg" href="#conteudo">Saltar al contenido</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -451,20 +451,20 @@ hesitar.</pre>
 <filter height="180%" id="m14a-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
 <pattern height="32" id="m14a-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#10b981" opacity="0.12" r="1.3"></circle></pattern>
 <marker id="m14a-ah" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#34d399"></path></marker>
-<marker id="m14a-ahc" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker>
+<marker id="m14a-ahc" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"></path></marker>
 </defs>
 <rect fill="url(#m14a-grid)" height="380" width="1000" x="0" y="0"></rect>
 <path d="M300,75 C450,75 480,75 700,75" fill="none" marker-end="url(#m14a-ah)" opacity="0.6" stroke="#34d399" stroke-width="1.8"></path>
 <path d="M860,110 C860,180 860,220 860,255" fill="none" marker-end="url(#m14a-ah)" opacity="0.6" stroke="#34d399" stroke-width="1.8"></path>
 <path d="M700,300 C550,300 480,300 300,300" fill="none" marker-end="url(#m14a-ah)" opacity="0.6" stroke="#34d399" stroke-width="1.8"></path>
-<path class="wf-a" d="M140,255 C140,190 140,150 140,110" fill="none" marker-end="url(#m14a-ahc)" opacity="0.7" stroke="#38bdf8" stroke-dasharray="6 6" stroke-width="1.8"></path>
+<path class="wf-a" d="M140,255 C140,190 140,150 140,110" fill="none" marker-end="url(#m14a-ahc)" opacity="0.7" stroke="#697B93" stroke-dasharray="6 6" stroke-width="1.8"></path>
 <rect fill="#0e2018" height="70" rx="14" stroke="#34d399" stroke-width="2" width="240" x="60" y="40"></rect>
 <text fill="#6ee7b7" font-family="Inter,sans-serif" font-size="17" font-weight="600" text-anchor="middle" x="180" y="68">1. Actuar</text>
 <text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="180" y="90">usa la herramienta sin detenerse a preguntar</text>
 <rect fill="#0e2018" height="70" rx="14" stroke="#34d399" stroke-width="2" width="240" x="700" y="40"></rect>
 <text fill="#6ee7b7" font-family="Inter,sans-serif" font-size="17" font-weight="600" text-anchor="middle" x="820" y="68">2. Resultado de la herramienta</text>
 <text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="820" y="90">salida real: prueba, diff, log, error</text>
-<rect fill="#0e1b26" height="70" rx="14" stroke="#38bdf8" stroke-width="2" width="240" x="700" y="255"></rect>
+<rect fill="#0e1b26" height="70" rx="14" stroke="#697B93" stroke-width="2" width="240" x="700" y="255"></rect>
 <text fill="#bfe6ff" font-family="Inter,sans-serif" font-size="17" font-weight="600" text-anchor="middle" x="820" y="283">3. Auditoría</text>
 <text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="820" y="305">¿cada afirmación coincide con el resultado de la herramienta?</text>
 <g filter="url(#m14a-glow)"><rect fill="#0e2018" height="70" rx="14" stroke="url(#m14a-grad)" stroke-width="2.5" width="240" x="60" y="255"></rect></g>
